@@ -1,0 +1,87 @@
+/* Machala Cargo Design System Tokens */
+:root {
+  /* Core Brand Palette */
+  --navy-950: #050a12;
+  --navy-900: #08111f;
+  --navy-850: #0c1a2e;
+  --navy-800: #10233d;
+  --navy-700: #142b4a; /* Official Brand Navy */
+  --navy-600: #1c3a63;
+  --navy-500: #285085;
+
+  --electric-500: #2589ff;
+  --electric-400: #4ca1ff;
+  --electric-300: #7abaff;
+  --electric-600: #1470e0;
+  --electric-glow: rgba(37, 137, 255, 0.28);
+
+  --teal-500: #19a7a1; /* Official Brand Teal */
+  --teal-400: #2ec4bd;
+  --teal-600: #128580;
+  --teal-glow: rgba(25, 167, 161, 0.24);
+
+  /* Neutrals */
+  --white: #ffffff;
+  --slate-50: #f4f7fb;
+  --slate-100: #e6ecf5;
+  --slate-200: #cdd7e6;
+  --slate-300: #aebcd1;
+  --slate-400: #8a9bb5;
+  --slate-500: #667892;
+  --slate-600: #43536b;
+
+  /* Semantic Status Colors */
+  --success: #22c55e;
+  --success-bg: rgba(34, 197, 94, 0.14);
+  --success-border: rgba(34, 197, 94, 0.32);
+
+  --warning: #f59e0b;
+  --warning-bg: rgba(245, 158, 11, 0.14);
+  --warning-border: rgba(245, 158, 11, 0.32);
+
+  --danger: #ef4444;
+  --danger-bg: rgba(239, 68, 68, 0.14);
+  --danger-border: rgba(239, 68, 68, 0.32);
+
+  --info: #38bdf8;
+  --info-bg: rgba(56, 189, 248, 0.14);
+  --info-border: rgba(56, 189, 248, 0.32);
+
+  /* Surfaces */
+  --bg-page: var(--navy-950);
+  --bg-elevated: rgba(12, 26, 46, 0.86);
+  --bg-card: rgba(16, 35, 61, 0.56);
+  --bg-card-solid: #0f2036;
+  --bg-card-hover: rgba(20, 43, 74, 0.78);
+  --bg-input: rgba(8, 17, 31, 0.85);
+  --border-subtle: rgba(148, 179, 219, 0.14);
+  --border-default: rgba(76, 161, 255, 0.22);
+  --border-strong: rgba(37, 137, 255, 0.48);
+
+  /* Typography */
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 22px 60px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 28px rgba(37, 137, 255, 0.22);
+  --shadow-teal: 0 0 26px rgba(25, 167, 161, 0.2);
+
+  /* Layout */
+  --nav-height: 74px;
+  --sidebar-width: 260px;
+  --container-max: 1240px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
