@@ -273,7 +273,7 @@ Machala.Pages.Landing = (function () {
             '</div>' +
             '<div class="hero-visual">' +
               '<div class="hero-visual-frame">' +
-                '<img src="assets/hero-truck.jpg" alt="Heavy commercial cargo truck traveling on a modern highway corridor at night" class="hero-image" />' +
+                '<img src="./hero-truck.jpg" alt="Heavy commercial cargo truck traveling on a modern highway corridor at night" class="hero-image" />' +
                 '<div class="hero-image-overlay"></div>' +
                 '<div class="hero-float-card">' +
                   '<div class="hero-float-icon"><span style="width:18px;height:18px;display:block">' + Machala.Icons.route + '</span></div>' +
@@ -475,7 +475,7 @@ Machala.Pages.Landing = (function () {
                 '<p class="text-muted mt-3" style="line-height:1.75;">Pakistan’s commercial logistics sector includes established digital freight platforms as well as traditional brokers. Machala Cargo does not own trucks and does not aim to replace a shipper’s judgment with black-box automation.</p>' +
                 '<p class="text-muted mt-3" style="line-height:1.75;">Our focus is straightforward: give small and mid-sized businesses organized load listings, give carriers direct visibility into real shipment requirements, present comparable PKR offers side by side, and keep booking records transparent for both sides.</p>' +
                 '<div class="split-image-wrap mt-6">' +
-                  '<img src="assets/warehouse-dock.jpg" alt="Modern commercial distribution warehouse loading dock with docked cargo trucks" />' +
+                  '<img src="./warehouse-dock.jpg" alt="Modern commercial distribution warehouse loading dock with docked cargo trucks" />' +
                 '</div>' +
               '</div>' +
               '<div>' +
